@@ -1,6 +1,6 @@
 # BULLET IT Solutions
 
-![BULLET IT Solutions](assets/logo.jpg)
+![BULLET IT Solutions](assets/logo.png)
 
 The website for **BULLET IT Solutions**, an IT company in Galle, Sri Lanka offering cloud, cybersecurity, networking, custom software and IT support. Clean SaaS-style layout with light and dark themes.
 
